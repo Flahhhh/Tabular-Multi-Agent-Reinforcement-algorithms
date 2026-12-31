@@ -24,11 +24,9 @@ This repository contains implementations of basic multi-agent tabular reinforcem
 
 ---
 ## Dependencies
-```text
-numpy>=1.21.0
-nashpy>=0.0.35
-tqdm>=4.64.0
-```
+* numpy>=1.21.0
+* nashpy>=0.0.35
+* tqdm>=4.64.0
 
 ---
 ## Project structure

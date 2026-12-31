@@ -7,13 +7,8 @@ This repository contains implementations of basic multi-agent tabular reinforcem
 ## Results
 |Algorithm|Environment|Plot|
 |-|-|-|
-|MAQ|GridV2|![MAQ agent trained in GridV2 env](plots/MAQ-GridV2.png)|
-|MAQ|Matrix|![MAQ agent trained in Matrix env](plots/MAQ-Matrix.png)|
-|NashQ|GridV1|![NashQ agent trained in GridV1 env](plots/NashQ-GridV1.png)|
 |NashQ|GridV2|![NashQ agent trained in GridV2 env](plots/NashQ-GridV2.png)|
-|NashQ|Matrix|![NashQ agent trained in Matrix env](plots/NashQ-Matrix.png)|
-|PHC|Matrix|![PHC agent trained in Matrix env](plots/PHC-Matrix.png)|
-|WoLF_PHC|Matrix|![WoLF_PHC agent trained in Matrix env](plots/WoLF_PHC-Matrix.png)|
+|WoLF_PHC|Matrix|![WoLF_PHC agent trained in Matrix env](plots/WoLFPHC-Matrix.png)|
 
 ---
 ## Algorithms
@@ -78,6 +73,11 @@ Tabular-Multi-Agent-Reinforcement-algorithms
 ```bash
    py train.py
 ```
+
+## Credits & References
+- To the Bauman Moscow State Technical University (BMSTU) - for the [study guide / teaching materials](https://bmstu.press/catalog/item/7425/) upon which the project is based.
+- WoLF-PHC: Bowling, M., & Veloso, M. (2002). Multiagent Learning Using a Variable Learning Rate. Artificial Intelligence, 136(2), 215-250.
+- Nash Q-Learning: Hu, J., & Wellman, M. P. (2003). Nash Q-Learning for General-Sum Stochastic Games. Journal of Machine Learning Research, 4, 1039-1069.
 
 ## License
 MIT License

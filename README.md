@@ -7,8 +7,8 @@ This repository contains implementations of basic multi-agent tabular reinforcem
 ## Results
 |Algorithm|Environment|Plot|
 |-|-|-|
-|NashQ|GridV2|![NashQ agent trained in GridV2 env](plots/NashQ-GridV2.png)|
-|WoLF_PHC|Matrix|![WoLF_PHC agent trained in Matrix env](plots/WoLFPHC-Matrix.png)|
+| **NashQ** | GridV2 | <img src="plots/NashQ-GridV2.png" alt="NashQ agent trained in GridV2 env" width="400"> |
+| **WoLF-PHC** | Matrix | <img src="plots/WoLFPHC-Matrix.png" alt="WoLF-PHC agent trained in Matrix env" width="400"> |
 
 ---
 ## Algorithms

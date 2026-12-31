@@ -7,13 +7,13 @@ This repository contains implementations of basic multi-agent tabular reinforcem
 ## Results
 |Algorithm|Environment|Plot|
 |-|-|-|
-|MAQ|GridV2|!(MAQ agent trained in GridV2 env)[plots/MAQ-GridV2.png]|
-|MAQ|Matrix|!(MAQ agent trained in Matrix env)[plots/MAQ-Matrix.png]|
-|NashQ|GridV1|!(NashQ agent trained in GridV1 env)[plots/NashQ-GridV1.png]|
-|NashQ|GridV2|!(NashQ agent trained in GridV2 env)[plots/NashQ-GridV2.png]|
-|NashQ|Matrix|!(NashQ agent trained in Matrix env)[plots/NashQ-Matrix.png]|
-|PHC|Matrix|!(PHC agent trained in Matrix env)[plots/PHC-Matrix.png]|
-|WoLF_PHC|Matrix|!(WoLF_PHC agent trained in Matrix env)[plots/WoLF_PHC-Matrix.png]|
+|MAQ|GridV2|![MAQ agent trained in GridV2 env](plots/MAQ-GridV2.png)|
+|MAQ|Matrix|![MAQ agent trained in Matrix env](plots/MAQ-Matrix.png)|
+|NashQ|GridV1|![NashQ agent trained in GridV1 env](plots/NashQ-GridV1.png)|
+|NashQ|GridV2|![NashQ agent trained in GridV2 env](plots/NashQ-GridV2.png)|
+|NashQ|Matrix|![NashQ agent trained in Matrix env](plots/NashQ-Matrix.png)|
+|PHC|Matrix|![PHC agent trained in Matrix env](plots/PHC-Matrix.png)|
+|WoLF_PHC|Matrix|![WoLF_PHC agent trained in Matrix env](plots/WoLF_PHC-Matrix.png)|
 
 ---
 ## Algorithms
